@@ -113,7 +113,7 @@ final class XmlNodeChildList extends AbstractList<XmlNode> implements ImmutableL
     @Override
     public XmlNodeChildList subList(final int from,
                                     final int to) {
-        return (XmlNodeChildList) this.subListMaybeSame(
+        return (XmlNodeChildList) this.subListMaybeSameOrFail(
                 from,
                 to
         );
